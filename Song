@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8">
+  <title>Creepin', Niagara Falls, One Of The Girls — The Weeknd</title>
+
+  <!-- Open Graph meta tags -->
+  <meta property="og:type" content="music.song">
+  <meta property="og:title" content="Creepin', Niagara Falls, One Of The Girls">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="https://linksharing.samsungcloud.com/dpy9FRAHDXqE">
+  <meta property="og:url" content="https://example.com/my-track">
+
+  <!-- فایل صوتی -->
+  <meta property="og:audio" content="https://linksharing.samsungcloud.com/8apV5463spVu">
+  <meta property="og:audio:type" content="audio/mpeg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Creepin', Niagara Falls, One Of The Girls">
+  <meta name="twitter:description" content="">
+  <meta name="twitter:image" content="https://linksharing.samsungcloud.com/dpy9FRAHDXqE">
+</head>
+<body>
+  <h1>Creepin', Niagara Falls, One Of The Girls — The Weeknd</h1>
+  <img src="https://linksharing.samsungcloud.com/dpy9FRAHDXqE" alt="کاور آهنگ" style="max-width:300px;">
+  <audio controls>
+    <source src="https://linksharing.samsungcloud.com/8apV5463spVu" type="audio/mpeg">
+    مرورگر شما از پخش صدا پشتیبانی نمی‌کند.
+  </audio>
+</body>
+</html>
